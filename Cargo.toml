@@ -9,8 +9,8 @@ repository = "https://github.com/endodod/Primordia"
 
 [workspace.dependencies]
 primordia-engine = { path = "engine" }
-rand_chacha = "0.3"
-rand_core = "0.6"
+rand_chacha = "0.10"
+rand_core = "0.10"
 
 [profile.release]
 lto = true
